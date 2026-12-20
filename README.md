@@ -1,6 +1,10 @@
 # Journal Scout Site
 
-Public GitHub Pages artifact for `journal.scansci.com`.
+[查询期刊与会议 / Open Journal Scout](https://journal.scansci.com/)
+
+在网站上查期刊指标和会议等级。想直接在文献库中筛选条目，可以安装 [Journal Scout for Zotero](https://github.com/Rimagination/journal-scout-zotero)。本仓库用于发布网页和公开汇总文件，完整数据由服务端提供。
+
+**Search journal metrics and conference rankings in a browser.** Use the [Zotero plugin](https://github.com/Rimagination/journal-scout-zotero) to work inside your library. The site and plugin have separate installation and deployment paths.
 
 This repository intentionally contains only the static website shell and public aggregate files.
 The full journal database, build scripts, and private source data stay in the private
