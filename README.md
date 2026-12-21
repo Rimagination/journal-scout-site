@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/journal-logo-home-288.webp" alt="Journal Scout" width="112">
+</p>
+
 # Journal Scout Site
 
 [简体中文](./README.zh-CN.md) · **English**
