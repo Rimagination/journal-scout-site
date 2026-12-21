@@ -2,6 +2,8 @@
   <img src="assets/journal-logo-home-288.webp" alt="Journal Scout" width="112">
 </p>
 
+<div align="center">
+
 # Journal Scout Site
 
 [简体中文](./README.zh-CN.md) · **English**
@@ -9,6 +11,8 @@
 **[Open Journal Scout](https://journal.scansci.com/)** to search journal metrics and conference rankings by name, abbreviation or ISSN. For filtering papers in your library, use the separate [Zotero plugin](https://github.com/Rimagination/journal-scout-zotero).
 
 [Institutional catalogs](https://journal.scansci.com/catalogs.html) · [Install extensions](https://journal.scansci.com/extension-install.html) · [Updates](https://journal.scansci.com/updates.html)
+
+</div>
 
 ## Quick start
 

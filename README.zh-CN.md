@@ -2,6 +2,8 @@
   <img src="assets/journal-logo-home-288.webp" alt="Journal Scout" width="112">
 </p>
 
+<div align="center">
+
 # Journal Scout Site
 
 **简体中文** · [English](./README.md)
@@ -9,6 +11,8 @@
 **[打开 Journal Scout](https://journal.scansci.com/)**，用刊名、会议名、缩写或 ISSN 查询期刊指标与会议等级。需要直接筛选文献库时，可使用 [Zotero 插件](https://github.com/Rimagination/journal-scout-zotero)。
 
 [高校与自定义目录](https://journal.scansci.com/catalogs.html) · [插件安装](https://journal.scansci.com/extension-install.html) · [更新记录](https://journal.scansci.com/updates.html)
+
+</div>
 
 ## 快速开始
 
