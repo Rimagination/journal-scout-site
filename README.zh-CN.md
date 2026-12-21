@@ -70,3 +70,22 @@ python scripts/zotero_release.py --data --remove-tag "Example raw tag"
 脚本将激活时间设在 65 分钟后，以等待一小时 API 缓存过期。客户端另加最多 30 分钟的随机延迟。新增 API 字段需要相应代码支持，内置商科目录更新需要重新发布插件。
 
 发布新版插件时，先上架 XPI 并更新安装页，再用 `python scripts/zotero_release.py --plugin-version 0.1.3.1` 更新信号。请将示例版本替换为已发布版本。该信号会提示用户下载，不会自行安装。
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/journal-scout-site">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2Fjournal-scout-site&type=date&legend=top-left)

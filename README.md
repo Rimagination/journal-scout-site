@@ -70,3 +70,22 @@ python scripts/zotero_release.py --data --remove-tag "Example raw tag"
 The helper schedules activation 65 minutes later to allow the one-hour API cache to expire. Clients add up to 30 minutes of random delay. New API fields require application support and changes to bundled business-ranking lists require a plugin release.
 
 For a plugin release, publish the XPI and update the installation page first. Then use `python scripts/zotero_release.py --plugin-version 0.1.3.1` with the actual published version and publish the signal. This prompts clients to download the update without installing it automatically.
+
+## About the author
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="Contact card for 川柏同学 with GitHub handle Rimagination and a WeChat QR code. Open the full-size image."></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fjournal-scout-site&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub star history for Rimagination/journal-scout-site">
+    </picture>
+  </a>
+</p>
+
+[Open the interactive Star History chart](https://www.star-history.com/?repos=Rimagination%2Fjournal-scout-site&type=date&legend=top-left)
