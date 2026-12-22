@@ -55,5 +55,5 @@ test('update-check metadata matches Chromium/Safari releases and the separately 
   assert.equal(nativeUrl.pathname, `/downloads/journal-scout-zotero-${zoteroVersion}.xpi`);
   const packageBytes = await readFile(new URL(`../downloads/journal-scout-zotero-${zoteroVersion}.xpi`, import.meta.url));
   assert.equal(nativeUpdate.update_hash, `sha256:${createHash('sha256').update(packageBytes).digest('hex')}`);
-  assert.deepEqual(nativeUpdate.applications.zotero, { strict_min_version: '7.0', strict_max_version: '10.0.*' });
+  assert.deepEqual(nativeUpdate.applications.zotero, { strict_min_version: '7.0', strict_max_version: '11.*' });
 });

@@ -33,7 +33,7 @@
 
 浏览器扩展和 Zotero 插件各自发布。Edge 与 Chrome 用户可从 [Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/journal-scout-%E6%9C%9F%E5%88%8A%E5%88%86%E5%8C%BA%E4%B8%8E%E5%BD%B1%E5%93%8D%E5%9B%A0%E5%AD%90/jehpajedcihlfkcichdodghfigadcmbk)、[Chrome 应用商店](https://chromewebstore.google.com/detail/journal-scout-%E6%9C%9F%E5%88%8A%E5%88%86%E5%8C%BA%E4%B8%8E%E5%BD%B1%E5%93%8D%E5%9B%A0%E5%AD%90/mnoflinhlbochdphhmjogjfnokncpoec)安装，或选官网的离线包。商店审核通过后才会推送更新。切换渠道时先停用旧扩展，避免标签重复。不同扩展 ID 间的设置不会自动迁移。
 
-本仓库安装页列出的发行文件包括 Chromium 离线包和 Safari Mac 临时测试包 v0.1.14、Firefox 签名包 v0.1.11 和 Zotero 插件 v0.1.3.1。Safari 测试包适用于 macOS Safari 18.4 及以上，尚未实机验证。请以安装页各渠道标注为准。
+本仓库安装页列出的发行文件包括 Chromium 离线包和 Safari Mac 临时测试包 v0.1.14、Firefox 签名包 v0.1.11 和 Zotero 插件 v0.1.6。Safari 测试包适用于 macOS Safari 18.4 及以上，尚未实机验证。请以安装页各渠道标注为准。
 
 ## 网站与数据维护
 
@@ -77,7 +77,7 @@ python scripts/zotero_release.py --data --remove-tag "Example raw tag"
 
 脚本将激活时间设在 65 分钟后，以等待一小时 API 缓存过期。客户端另加最多 30 分钟的随机延迟。新增 API 字段需要相应代码支持，内置商科目录更新需要重新发布插件。
 
-发布新版插件时，先上架 XPI 并更新安装页，再用 `python scripts/zotero_release.py --plugin-version 0.1.3.1` 更新信号。请将示例版本替换为已发布版本。该信号会提示用户下载，不会自行安装。
+发布新版插件时，先上架 XPI 并更新安装页，再用 `python scripts/zotero_release.py --plugin-version 0.1.6` 更新信号。请将示例版本替换为已发布版本。该信号会提示用户下载，不会自行安装。
 
 ## 作者名片
 

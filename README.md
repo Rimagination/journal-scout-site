@@ -33,7 +33,7 @@ The catalog page requires no login. Local spreadsheets use three columns for nam
 
 Browser extensions and the Zotero plugin have separate release schedules. Edge and Chrome users can install from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/journal-scout-%E6%9C%9F%E5%88%8A%E5%88%86%E5%8C%BA%E4%B8%8E%E5%BD%B1%E5%93%8D%E5%9B%A0%E5%AD%90/jehpajedcihlfkcichdodghfigadcmbk) or the [Chrome Web Store](https://chromewebstore.google.com/detail/journal-scout-%E6%9C%9F%E5%88%8A%E5%88%86%E5%8C%BA%E4%B8%8E%E5%BD%B1%E5%93%8D%E5%9B%A0%E5%AD%90/mnoflinhlbochdphhmjogjfnokncpoec), or choose a manual package. Stores distribute updates after review. Disable the old installation when switching channels to prevent duplicate badges. Settings do not automatically transfer between extension IDs.
 
-This revision's installation page lists v0.1.14 for manual Chromium downloads and the Safari Mac test package, v0.1.11 for the signed Firefox package and v0.1.3.1 for Zotero. The temporary Safari package targets macOS Safari 18.4 or later and awaits testing on a physical device. Check each channel on the installation page before downloading.
+This revision's installation page lists v0.1.14 for manual Chromium downloads and the Safari Mac test package, v0.1.11 for the signed Firefox package and v0.1.6 for Zotero. The temporary Safari package targets macOS Safari 18.4 or later and awaits testing on a physical device. Check each channel on the installation page before downloading.
 
 ## Site and data maintenance
 
@@ -77,7 +77,7 @@ python scripts/zotero_release.py --data --remove-tag "Example raw tag"
 
 The helper schedules activation 65 minutes later to allow the one-hour API cache to expire. Clients add up to 30 minutes of random delay. New API fields require application support and changes to bundled business-ranking lists require a plugin release.
 
-For a plugin release, publish the XPI and update the installation page first. Then use `python scripts/zotero_release.py --plugin-version 0.1.3.1` with the actual published version and publish the signal. This prompts clients to download the update without installing it automatically.
+For a plugin release, publish the XPI and update the installation page first. Then use `python scripts/zotero_release.py --plugin-version 0.1.6` with the actual published version and publish the signal. This prompts clients to download the update without installing it automatically.
 
 ## About the author
 
